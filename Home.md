@@ -3,7 +3,7 @@ Welcome to the ISEN32 wiki!
 ***
 This page contains the basic information of the board.
 
-![my board](https://github.com/JulioAlexanderAguilarAngulo/ISEN32/blob/master/img1.jpg)
+![my board](https://github.com/JulioAlexanderAguilarAngulo/ISEN32/blob/master/img3.png)
 
 ***
 ### Description
